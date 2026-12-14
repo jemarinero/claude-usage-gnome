@@ -1,0 +1,42 @@
+.claude-usage-box {
+  spacing: 6px;
+}
+
+.claude-usage-label {
+  font-feature-settings: "tnum";
+}
+
+.claude-usage-label.claude-usage-warning,
+.claude-usage-item-value.claude-usage-warning {
+  color: #f6c344;
+}
+
+.claude-usage-label.claude-usage-critical,
+.claude-usage-item-value.claude-usage-critical {
+  color: #ff6b5e;
+  font-weight: bold;
+}
+
+.claude-usage-item {
+  spacing: 4px;
+  min-width: 260px;
+}
+
+.claude-usage-item-title {
+  font-weight: bold;
+}
+
+.claude-usage-item-value {
+  font-feature-settings: "tnum";
+}
+
+.claude-usage-item-sub,
+.claude-usage-status {
+  font-size: 0.85em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* La barra se dibuja con Cairo (lib/bar.js); aqui solo se fija su altura. */
+.claude-usage-bar {
+  height: 6px;
+}

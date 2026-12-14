@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.claude-usage" path="/org/gnome/shell/extensions/claude-usage/">
+    <key name="refresh-interval" type="i">
+      <default>300</default>
+      <summary>Intervalo de actualizacion (segundos)</summary>
+      <description>Cada cuanto se consulta el uso. Por debajo de 5 minutos la API puede devolver 429.</description>
+    </key>
+    <key name="credentials-path" type="s">
+      <default>''</default>
+      <summary>Ruta del fichero de credenciales</summary>
+      <description>Vacio = $CLAUDE_CONFIG_DIR/.credentials.json o ~/.claude/.credentials.json</description>
+    </key>
+    <key name="warn-threshold" type="i">
+      <default>75</default>
+      <summary>Umbral de aviso (%)</summary>
+    </key>
+    <key name="critical-threshold" type="i">
+      <default>90</default>
+      <summary>Umbral critico (%)</summary>
+    </key>
+    <key name="show-window-labels" type="b">
+      <default>true</default>
+      <summary>Mostrar "5h" y "7d" junto al porcentaje</summary>
+    </key>
+    <key name="show-reset-in-panel" type="b">
+      <default>false</default>
+      <summary>Mostrar el tiempo hasta el reinicio en el panel</summary>
+    </key>
+    <key name="panel-position" type="s">
+      <default>'right'</default>
+      <summary>Posicion en el panel: left, center o right</summary>
+    </key>
+    <key name="icon-path" type="s">
+      <default>''</default>
+      <summary>Icono personalizado (ruta a un SVG o PNG). Vacio = icono incluido</summary>
+    </key>
+  </schema>
+</schemalist>

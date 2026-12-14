@@ -1,0 +1,9 @@
+{
+  "uuid": "claude-usage@josue.dev",
+  "name": "Claude Usage",
+  "description": "Muestra en el panel el uso de los limites de 5 horas y 7 dias de tu plan de Claude. Lee el token OAuth que guarda Claude Code en ~/.claude/.credentials.json.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.claude-usage",
+  "url": "https://github.com/jemarinero/claude-usage-gnome",
+  "version": 5
+}
